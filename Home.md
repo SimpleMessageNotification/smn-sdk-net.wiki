@@ -45,6 +45,7 @@ namespace Smn.Example
                 "youDomainName", 
                 "youPassword", 
                 "cn-north-1");
+            // 设置请求对象
             SmsPublishRequest request = new SmsPublishRequest
             {
                 // 发送手机号码 号码格式 (+)(国家码)(手机号码)
@@ -55,6 +56,7 @@ namespace Smn.Example
             };
             try
             {
+                // 发送请求并返回响应
                 SmsPublishResponse response = smnClient.SendRequest(request);
                 string result = response.MessageId;
                 Console.WriteLine("{0}", result);
@@ -67,6 +69,7 @@ namespace Smn.Example
         }
     }
 }
+
 
 ```
 
