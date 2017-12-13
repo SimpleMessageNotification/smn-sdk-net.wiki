@@ -69,8 +69,6 @@ namespace Smn.Example
         }
     }
 }
-
-
 ```
 
 # API参考
