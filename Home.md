@@ -12,7 +12,7 @@
 ##  获取 dll 包
 * SMN 服务的dll 包可以在本项目里获取:[SDK的dll下载地址](https://github.com/SimpleMessageNotification/smn-sdk-net/tree/master/smn-sdk-net-example/lib)  <br/>
 
-## 引入JAR包
+## 引入dll包
 
 * 在您的应用程序需要引入smn-sdk-net.dll
 
