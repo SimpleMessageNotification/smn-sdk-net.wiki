@@ -10,7 +10,7 @@
 # SDK 获取和安装
 
 ##  获取 dll 包
-* SMN 服务的dll 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-net/tree/master/smn-sdk-net-example/lib)  <br/>
+* SMN 服务的dll 包可以在本项目里获取:[SDK的dll下载地址](https://github.com/SimpleMessageNotification/smn-sdk-net/tree/master/smn-sdk-net-example/lib)  <br/>
 
 ## 引入JAR包
 
@@ -28,7 +28,7 @@
 
 ## 发送短信样例
 ```
-       using Smn;
+using Smn;
 using Smn.Request.Sms;
 using Smn.Response.Sms;
 using System;
@@ -40,7 +40,11 @@ namespace Smn.Example
         public static void Main(string[] args)
         {
             // 初始化client
-            SmnClient smnClient = new SmnClient("youUserName", "youDomainName", "youPassword", "cn-north-1");
+            SmnClient smnClient = new SmnClient(
+                "youUserName", 
+                "youDomainName", 
+                "youPassword", 
+                "cn-north-1");
             SmsPublishRequest request = new SmsPublishRequest
             {
                 // 发送手机号码 号码格式 (+)(国家码)(手机号码)
@@ -63,7 +67,6 @@ namespace Smn.Example
         }
     }
 }
-
 
 ```
 
