@@ -41,10 +41,10 @@ namespace Smn.Example
         {
             // 初始化client
             SmnClient smnClient = new SmnClient(
-                "youUserName", 
-                "youDomainName", 
-                "youPassword", 
-                "cn-north-1");
+                "YourUserName",
+                "YourDomainName",
+                "YourPlainPassword",
+                "YourRegionName");
             // 设置请求对象
             SmsPublishRequest request = new SmsPublishRequest
             {
