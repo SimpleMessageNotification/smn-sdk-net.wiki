@@ -9,12 +9,14 @@
 
 # SDK 获取和安装
 
-##  获取 dll 包
+##  获取SDK dll 包
 * SMN 服务的dll 包可以在本项目里获取:[SDK的dll下载地址](https://github.com/SimpleMessageNotification/smn-sdk-net/tree/master/smn-sdk-net-example/lib)  <br/>
 
-## 引入dll包
+## 第三方依赖包
+* 使用SDK需要引入Newtonsoft.Json.dll.可以在本项目里获取:[依赖包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-net/tree/master/smn-sdk-net-example/lib)  <br/>
 
-* 在您的应用程序需要引入smn-sdk-net.dll
+## 引入dll包
+* 在您的应用程序需要引入smn-sdk-net.dll，Newtonsoft.Json.dll
 
 # 开始使用
 
